@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "nodemailer-mock": "^2.0.9"
+  }
+}

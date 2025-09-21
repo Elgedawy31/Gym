@@ -1,0 +1,35 @@
+{
+  "compilerOptions": {
+    // Environment setup
+    "lib": ["ES2020"], // متوافق مع Node.js v18/v20
+    "target": "ES2020", // مناسب للخلفيات
+    "module": "Node16", // دعم ES Modules مع Node.js
+    "moduleResolution": "Node16", // متوافق مع Node.js
+    "esModuleInterop": true, // يسهل استيراد CommonJS
+    "allowJs": true, // السماح بملفات JS إذا لزم الأمر
+    "types": ["node"], // Explicitly include Node.js types
+
+    // Output and structure
+    "outDir": "./dist", // مجلد مخرجات التجميع
+    "rootDir": "./src", // مجلد المصدر
+    "sourceMap": true, // لتسهيل التصحيح أثناء التطوير
+
+    // Best practices
+    "strict": true,
+    "skipLibCheck": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedIndexedAccess": true,
+    "noImplicitOverride": true,
+    "noUnusedLocals": true, // التحقق من المتغيرات غير المستخدمة
+    "noUnusedParameters": true, // التحقق من المعاملات غير المستخدمة
+    "resolveJsonModule": true,
+    "strictNullChecks": true,
+
+
+    // Additional checks
+    "forceConsistentCasingInFileNames": true, // يفرض تناسق أسماء الملفات
+    "noImplicitReturns": true // يتطلب إرجاع قيمة في جميع المسارات
+  },
+  "include": ["src/**/*"], // تضمين جميع ملفات src
+  "exclude": ["node_modules", "dist"] // استبعاد المجلدات غير الضرورية
+}

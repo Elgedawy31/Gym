@@ -1,0 +1,19 @@
+{
+  "lockfileVersion": 1,
+  "workspaces": {
+    "": {
+      "dependencies": {
+        "nodemailer-mock": "^2.0.9",
+      },
+    },
+  },
+  "packages": {
+    "debug": ["debug@4.4.3", "", { "dependencies": { "ms": "^2.1.3" } }, "sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA=="],
+
+    "ms": ["ms@2.1.3", "", {}, "sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA=="],
+
+    "nodemailer": ["nodemailer@7.0.6", "", {}, "sha512-F44uVzgwo49xboqbFgBGkRaiMgtoBrBEWCVincJPK9+S9Adkzt/wXCLKbf7dxucmxfTI5gHGB+bEmdyzN6QKjw=="],
+
+    "nodemailer-mock": ["nodemailer-mock@2.0.9", "", { "dependencies": { "debug": "^4.4.0" }, "peerDependencies": { "nodemailer": "^6.x || ^7.x" } }, "sha512-aDYiH2oUCE6NYolHssoorV7rWLR7Dfn6ZPjF3p3rtJkueHc7bU8VA6VpSslL4ffkTYbbNmpU5huEoIXYdK5Fgg=="],
+  }
+}
